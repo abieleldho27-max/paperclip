@@ -6,10 +6,10 @@ This project is a remake of an arcade-style game created in Unity with C#. In th
 ---
 
 ## Features
-- A working health system
-- 4-way movement
-- Respawn
-- Gain points
+- A 3 life health bar
+- 4-way player movement
+- Player respawns when you lose a life
+- Score tracking
 
 ---
 
@@ -29,26 +29,26 @@ This project is a remake of an arcade-style game created in Unity with C#. In th
 ---
 
 ## What I Learned
-Through this project, I learned:
-- How to instantiate Prefabs
-- How to randomize integers
-- How to implement UI elements
-- How to change the sprites of prefabs
-- How to change scenes
-- How to reference GameObjects and components from scripts
+
+- Instantiating Prefabs
+- using ```Random.Range``` to integers
+- Implementing UI elements (TMP)
+- Changing the sprites of prefabs
+- Adding and managing multiple scenes
+- Referencing GameObjects and components from scripts
   
 
 ---
 
 ## Challenges
-One challenge that I encountered was getting the prefabs for the health icons to spawn correctly. They wouldn't appear consistently, so I resorted to just creating a script for each prefab.
+One challenge that I encountered was getting the prefabs for the health icons to spawn correctly. They wouldn't appear consistently, so after trying some other options, I decided to create a separate prefab and script for each health icon. This way, the spawning became much more reliable.
 
 ---
 ## Future Improvements
 
 - Add Walls and boundaries 
 - Improve the score system by creating more ways to get points
-- Add more UI, like a start menu
+- Add more UI, like a start menu, and other elements
 - Polishing the game and adding custom player icons.
 
 ---
